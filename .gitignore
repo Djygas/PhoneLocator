@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keystore (не коммитить!)
+*.jks
+*.keystore

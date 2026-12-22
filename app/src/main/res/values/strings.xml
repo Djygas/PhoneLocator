@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneLocator</string>
+    <string name="hint_phone_number">Введите номер телефона</string>
+    <string name="btn_search">🔍 Найти</string>
+    <string name="btn_my_location">📍 Моё местоположение</string>
+    <string name="btn_clear">✕</string>
+    <string name="search_results">Результаты поиска</string>
+    <string name="no_results">Введите номер телефона для поиска</string>
+    <string name="searching">Поиск…</string>
+    <string name="operator_label">Оператор</string>
+    <string name="region_label">Регион</string>
+    <string name="coordinates_label">Координаты</string>
+    <string name="address_label">Адрес</string>
+    <string name="accuracy_label">Точность</string>
+    <string name="share_text">Поделиться</string>
+    <string name="copy_text">Копировать</string>
+    <string name="clear_history">Очистить историю</string>
+    <string name="location_found">Местоположение найдено</string>
+    <string name="location_not_found">Не удалось определить местоположение</string>
+    <string name="invalid_phone">Некорректный номер телефона</string>
+    <string name="history_cleared">История очищена</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Профиль конфигурации для Release сборки -->
+<profile xmlns:tools="http://schemas.android.com/tools"
+    tools:targetApi="28">
+    <configurations>
+        <profileable android:shell="true"/>
+    </configurations>
+</profile>
